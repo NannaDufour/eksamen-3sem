@@ -16,6 +16,7 @@ export default async function SlugEvent({
   const events: NightclubEventType[] = await getEvents();
   const event = events.find((e) => e.slug === slug);
 
+  // AI genereret, da Typescript klagede over at event kunne være undefined og vi vidste ikke hvordan vi kunne løse det selv
   if (!event) {
     notFound();
   }
